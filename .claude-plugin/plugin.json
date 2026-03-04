@@ -1,0 +1,5 @@
+{
+  "name": "stock-mover",
+  "description": "Analyze why a stock moved. Takes a ticker symbol and produces a detailed report on price action drivers using live or previous-day data.",
+  "version": "1.0.0"
+}
